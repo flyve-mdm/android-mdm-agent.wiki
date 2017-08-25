@@ -15,3 +15,5 @@ cd flyve-mdm-android-agent/`
 3. When prompted, select the app folder, `example: ~/flyve-mdm-android-agent`
 4. Press Sync Project with Gradle Files
 5. Run the app
+
+![Android Studio Bar](https://github.com/flyve-mdm/flyve-mdm-android-agent/wiki/pics/android-studio-bar.png)
