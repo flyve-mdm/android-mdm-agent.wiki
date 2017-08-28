@@ -4,23 +4,23 @@ This are the folder structure:
 
 ![Android Project Structure](https://github.com/flyve-mdm/flyve-mdm-android-agent/wiki/pics/android-project-structure.png)
 
-* adapter
+## adapter
 All the adapters used by Listviews, RecyclesViews, TabViews or any object that needs adapters
 
-* core
+## core
 Here is all the model and controllers files 
 
-* data
+## data
 Management of Local Storage or any other storage class
 
-* security
+## security
 Management security information class 
 
-* services
+## services
 Management services of the app
 
-* ui
+## ui
 All the User Interfaz information
 
-* utils
+## utils
 Any global helpers or utils class
